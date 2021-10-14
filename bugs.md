@@ -15,13 +15,10 @@
 * After you beat Opal dragon beat you get slow requires loading?
 
 ## Licensing Issues
-Found a few relevant links
 
 https://sourceforge.net/p/kqlives/mailman/message/3298779/
 https://sourceforge.net/p/kqlives/mailman/message/3298807/
 https://sourceforge.net/p/kqlives/mailman/message/6246535/
 https://sourceforge.net/p/kqlives/news/2004/08/extra-tracks-for-use-in-kq-uploaded/
-Also is there a better 'forum' for these discussions than a github issue?
-
 https://sourceforge.net/p/kqlives/mailman/message/25524419/
 (although in that case the composer was happy if we used his music, with credit)
