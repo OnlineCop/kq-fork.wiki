@@ -1,5 +1,5 @@
 ## Engine Bugs/Issues
-* Is doom spell working? (or was it just that I had cheats on?)
+* Is doom spell working?
 * Mobs use tremor spell for 0 damage. Maybe they have no magic stat?
 * Controller can’t select escape?
 * Spell colors seem different
