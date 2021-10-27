@@ -2,6 +2,7 @@
 * Is doom spell working?
 * Mobs use tremor spell for 0 damage. Maybe they have no magic stat?
 * Controller can’t select escape?
+* Sweep skill is broken
 * Spell colors seem different.
 
 ## Map Issues
