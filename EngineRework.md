@@ -12,3 +12,4 @@
 * Support for sprites taller than tile size.
   * Many OGA sprites are at least 18px tall.
 * Better window scaling for larger monitors.
+* Support for multiple tilesets per map.
