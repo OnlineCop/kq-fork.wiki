@@ -2,6 +2,7 @@
 * Is doom spell working?
 * Mobs use tremor spell for 0 damage. Maybe they have no magic stat?
 * Controller can’t select escape?
+* On load of a game you can't access the system menu until you move one tile.
 
 ## Map Issues
 * Diagonal exit of buildings.
@@ -9,11 +10,7 @@
 * Cave1 needs some tile cleanup.
 
 ## Map Script Issues
-* Tower stones puzzle messed up.
-  * What stone to place overlaps text (white, black).
-  * It's a little hard to follow.
 * The coliseum person turned into Cassandra after you won.
-* Derig wants to do grotto unadium again after quest completion.
 * After you beat Opal dragon, you get slow.
   * Requires loading?
 
