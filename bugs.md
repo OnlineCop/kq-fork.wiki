@@ -3,6 +3,7 @@
 * Mobs use tremor spell for 0 damage. Maybe they have no magic stat?
 * Controller can’t select escape?
 * On load of a game you can't access the system menu until you move one tile.
+* attacking with no weapons crashes
 
 ## Map Issues
 * Diagonal exit of buildings.
