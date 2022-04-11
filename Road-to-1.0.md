@@ -11,5 +11,8 @@ Stuff left to do:
 - Check for bugs (the coliseum has some edge cases that might show up)
 - Change tile graphics
 - Change music not created by Josh's cousin as outlined in the sourceforge posts as outlined on the wiki page
+- (OPTIONAL idea) Add Optional super boss that lets you get Chendigal and chendigra locked behind sealed door(need crystal) in sea tunnel. (This could be anticlimatic because Malkaron is immune to all attacks because of his opal armor)
+- (OPTIONAL idea) Add ruined city of Xenar and add in Optional super boss that lets you get X-Surge locked behind sealed door(need crystal) 
+
 
 
