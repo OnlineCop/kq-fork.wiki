@@ -51,7 +51,7 @@ Building on windows with new SDL branch on (road_to_1.0)
     }
   ]
 }`
-* And made a vcpkg.json
+* And made a vcpkg.json file in the root kq folder
 `{
   "name": "kq",
   "version-string": "0.99",
@@ -65,4 +65,6 @@ Building on windows with new SDL branch on (road_to_1.0)
     "tinyxml2"
   ]
 }`
+* Then I opened the kq-fork folder in VisualStudio2019 and regenerated the CMake Cache and then it built on windows.
 
+I haven't committed this yet because we have to decide if we want to commit the vcpkg.json and force the libraries to be installed in your build folder or if I should learn how to modify the cmakesettings to go off of global vcpkg installs, and then we add the vcpkg install command to the readme.  
