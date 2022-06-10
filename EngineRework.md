@@ -13,3 +13,56 @@
   * Many OGA sprites are at least 18px tall.
 * Better window scaling for larger monitors.
 * Support for multiple tilesets per map.
+
+
+Building on windows with new SDL branch on (road_to_1.0)
+* Install vcpkg https://vcpkg.io/en/getting-started.html.
+* I commented out include(FindPkgConfig) and pkg_check_modules(SDL2_MIXER REQUIRED sdl2_mixer) in CMakeLists.txt
+* I modified CMakeSettings.json
+`{
+  "configurations": [
+    {
+      "name": "x64-Debug",
+      "generator": "Ninja",
+      "configurationType": "Debug",
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "variables": [
+        {
+          "name": "VCPKG_MANIFEST_MODE",
+          "value": "True",
+          "type": "BOOL"
+        },
+        {
+          "name": "VCPKG_MANIFEST_INSTALL",
+          "value": "True",
+          "type": "BOOL"
+        },
+        {
+          "name": "KQ_DATADIR",
+          "value": "<REPLACE WITH YOUR KQ DATA FOLDER>",
+          "type": "STRING"
+        }
+      ]
+    }
+  ]
+}`
+* And made a vcpkg.json
+`{
+  "name": "kq",
+  "version-string": "0.99",
+  "dependencies": [
+    "pkgconf",
+    "sdl2",
+    "sdl2-mixer",
+    "lua",
+    "libpng",
+    "zlib",
+    "tinyxml2"
+  ]
+}`
+
