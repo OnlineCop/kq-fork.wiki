@@ -15,7 +15,7 @@
 * Support for multiple tilesets per map.
 
 
-Building on windows with new SDL branch on (road_to_1.0)
+## Building on windows with new SDL branch on (road_to_1.0)
 * Install vcpkg https://vcpkg.io/en/getting-started.html.
 * I commented out include(FindPkgConfig) and pkg_check_modules(SDL2_MIXER REQUIRED sdl2_mixer) in CMakeLists.txt
 * I modified CMakeSettings.json
