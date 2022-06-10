@@ -44,7 +44,7 @@
         },
         {
           "name": "KQ_DATADIR",
-          "value": "<REPLACE WITH YOUR KQ DATA FOLDER>",
+          "value": "<REPLACE WITH YOUR KQ FOLDER>",
           "type": "STRING"
         }
       ]
