@@ -67,4 +67,5 @@
 }`
 * Then I opened the kq-fork folder in VisualStudio2019 and regenerated the CMake Cache and then it built on windows.
 
-I haven't committed this yet because we have to decide if we want to commit the vcpkg.json and force the libraries to be installed in your build folder or if I should learn how to modify the cmakesettings to go off of global vcpkg installs, and then we add the vcpkg install or apt install commands to the readme.   
+I haven't committed this yet because we have to decide if we want to commit the vcpkg.json and force the libraries to be installed in your build folder or if I should learn how to modify the cmakesettings to go off of global vcpkg installs, and then we add the vcpkg install or apt install commands to the readme. I'm leaning toward maybe we should learn how to make vcpkg integrate with CMake correctly so I can generate a real Visual Studio Solution, going off a straight Cmake project has some quirks. 
+
