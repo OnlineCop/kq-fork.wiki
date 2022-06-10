@@ -69,3 +69,5 @@
 
 I haven't committed this yet because we have to decide if we want to commit the vcpkg.json and force the libraries to be installed in your build folder or if I should learn how to modify the cmakesettings to go off of global vcpkg installs, and then we add the vcpkg install or apt install commands to the readme. I'm leaning toward maybe we should learn how to make vcpkg integrate with CMake correctly so I can generate a real Visual Studio Solution, going off a straight Cmake project has some quirks. 
 
+Hmm maybe I should have followed the vcpkg instructions better. Running `cmake -B build/ -S . -DKQ_DATADIR=YOUR PATH/kq-fork -DCMAKE_TOOLCHAIN_FILE=YOUR PATH/vcpkg/scripts/buildsystems/vcpkg.cmake` made the Visual Studio project just fine.
+
